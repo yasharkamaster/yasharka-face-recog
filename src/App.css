@@ -1,0 +1,91 @@
+.app-shell {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+h1 {
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  margin-bottom: 1.6rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+button,
+input {
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.95rem;
+  color: #f3f4f6;
+  background: #1f2937;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover:enabled {
+  background: #111827;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+button.secondary {
+  border-color: #9ca3af;
+}
+
+input {
+  min-width: 200px;
+}
+
+.video-wrapper {
+  position: relative;
+  width: min(740px, 92vw);
+  margin: 0 auto 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #374151;
+}
+
+video,
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.status {
+  text-align: left;
+  width: min(740px, 92vw);
+  margin: 0 auto;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+}
+
+.status p {
+  margin: 0.35rem 0;
+}
+
+.error {
+  color: #fca5a5;
+}
